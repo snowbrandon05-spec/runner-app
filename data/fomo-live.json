@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T16:08:20-05:00",
-  "observed_at": "2026-11-28T16:08:20-05:00",
+  "updated_at": "2026-11-28T16:27:56-05:00",
+  "observed_at": "2026-11-28T16:27:56-05:00",
   "account": {
     "avg_hold": "2h 43m",
     "bio": null,
@@ -28,7 +28,7 @@
       "amount": 8.29e-06,
       "value": 0.0,
       "pct": 4.04,
-      "note": "Shown as 0.00000829 AAPLX $0.00 +4.04% (green), MC $229.5M, avg entry $220.6M MC / $346.08, PnL +$0 on the published 16:08:20 1920x1200 official Open /tmp/fomo-gorkbot-desktop-1602-helper-official.png. Amount, value, percent, MC, and avg entry unchanged vs published 15:41:19 official (then also +4.04% green, MC $229.5M, avg entry $220.6M MC / $346.08). Visible Open order on this official frame is AAPLX then Snowball. Account stats were visible on this official Open frame. The left profile identity block was expanded on this official frame. Parent visual inspection of the official PNG (full Open rows plus a 2x Open-table crop) reads +4.04%, MC $229.5M (not $229.6M), and avg entry $220.6M MC / $346.08. The helper report listed the same official AAPLX marks, which parent confirmed. The first official.png is VALID: un-hovered Open + Transactions, Show dust checked, no popover/menu/row hover, pointer on the empty taskbar. No official retake was needed. open-positions.png and transactions.png are the same valid official bytes (helper copies; parent confirmed byte identity and left mtimes at 16:08:20 ET). Later hover frames were not used for official Open marks. Tokens/Perps cash was taken from the valid open-total-cash-retake.png hover, not from the official frame."
+      "note": "Shown as 0.00000829 AAPLX $0.00 +4.04% (green), MC $229.5M, avg entry $220.6M MC / $346.08, PnL +$0 on the published 16:27:56 1920x1200 official Open /tmp/fomo-gorkbot-desktop-1623-helper-official.png. Amount, value, percent, MC, and avg entry unchanged vs published 16:08:20 official (then also +4.04% green, MC $229.5M, avg entry $220.6M MC / $346.08). Visible Open order on this official frame is AAPLX then Snowball. Account stats were visible on this official Open frame. The left profile identity block was expanded on this official frame. Parent visual inspection of the official PNG (full Open rows plus a 2x Open-table crop) reads +4.04%, MC $229.5M (not $229.6M), and avg entry $220.6M MC / $346.08. The helper report listed the same official AAPLX marks, which parent confirmed. The first official.png is VALID: un-hovered Open + Transactions, Show dust checked, no popover/menu/row hover, pointer on the empty taskbar. No official retake was needed. open-positions.png and transactions.png are the same valid official bytes (helper copies; parent confirmed byte identity and left mtimes at 16:27:56 ET). Later hover frames were not used for official Open marks. Tokens/Perps cash was taken from the valid first open-total-cash.png hover, not from the official frame."
     },
     {
       "symbol": "Snowball",
@@ -37,7 +37,7 @@
       "amount": 4.02,
       "value": 0.0,
       "pct": 27.19,
-      "note": "Shown as 4.02 Snowball $0.00 +27.19% (green), MC $305K, avg entry $239.7K MC / $0.000247, PnL +$0 on the published 16:08:20 1920x1200 official Open /tmp/fomo-gorkbot-desktop-1602-helper-official.png. Amount, value, percent, MC, and avg entry unchanged vs published 15:41:19 official (then also +27.19% green, MC $305K, avg entry $239.7K MC / $0.000247). Visible Open order on this official frame is AAPLX then Snowball. This remains leftover dust after the large 1.1M Snowball position was closed in the 14:37-15:05 window. Parent visual inspection of the official PNG (full Open rows plus a 2x Open-table crop) reads MC $305K, +27.19%, and avg entry $239.7K MC / $0.000247. The helper report listed the same official Snowball marks, which parent confirmed. Later hover frames were not used for official Open marks."
+      "note": "Shown as 4.02 Snowball $0.00 +27.19% (green), MC $305K, avg entry $239.7K MC / $0.000247, PnL +$0 on the published 16:27:56 1920x1200 official Open /tmp/fomo-gorkbot-desktop-1623-helper-official.png. Amount, value, percent, MC, and avg entry unchanged vs published 16:08:20 official (then also +27.19% green, MC $305K, avg entry $239.7K MC / $0.000247). Visible Open order on this official frame is AAPLX then Snowball. This remains leftover dust after the large 1.1M Snowball position was closed in the 14:37-15:05 window. Parent visual inspection of the official PNG (full Open rows plus a 2x Open-table crop) reads MC $305K, +27.19%, and avg entry $239.7K MC / $0.000247. The helper report listed the same official Snowball marks, which parent confirmed. Later hover frames were not used for official Open marks."
     }
   ],
   "trades": [
@@ -51,7 +51,7 @@
       "pnl_pct": null,
       "by": "feed",
       "price": 0.000135,
-      "note": "Elonmas Buy $36.54, price $0.000135, 2d, published 16:08:20 official Open Transactions un-scrolled row 1 on /tmp/fomo-gorkbot-desktop-1602-helper-official.png. Same row as published 1533 official; age stayed 2d. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2d. Parent pixel comparison of the official TX table region vs the 15:41:19 official was identical (0 changed pixels in the TX data area)."
+      "note": "Elonmas Buy $36.54, price $0.000135, 2d, published 16:27:56 official Open Transactions un-scrolled row 1 on /tmp/fomo-gorkbot-desktop-1623-helper-official.png. Same row as published 1602 official; age stayed 2d. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2d. Parent pixel comparison of the official TX table region vs the 16:08:20 official was identical (0 changed pixels in the TX data area)."
     },
     {
       "ts": null,
@@ -63,7 +63,7 @@
       "pnl_pct": null,
       "by": "feed",
       "price": null,
-      "note": "H8sMJS...dK3WjS Received +$37.29, 2d, published 16:08:20 official Open Transactions un-scrolled row 2 on /tmp/fomo-gorkbot-desktop-1602-helper-official.png. Same row as published 1533 official; age stayed 2d. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2d. Parent pixel comparison of the official TX table region vs the 15:41:19 official was identical (0 changed pixels in the TX data area)."
+      "note": "H8sMJS...dK3WjS Received +$37.29, 2d, published 16:27:56 official Open Transactions un-scrolled row 2 on /tmp/fomo-gorkbot-desktop-1623-helper-official.png. Same row as published 1602 official; age stayed 2d. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2d. Parent pixel comparison of the official TX table region vs the 16:08:20 official was identical (0 changed pixels in the TX data area)."
     },
     {
       "ts": null,
@@ -75,7 +75,7 @@
       "pnl_pct": null,
       "by": "feed",
       "price": 0.000193,
-      "note": "Elonmas Buy $24.04, price $0.000193, 2d, published 16:08:20 official Open Transactions un-scrolled row 3 on /tmp/fomo-gorkbot-desktop-1602-helper-official.png. Same row as published 1533 official; age stayed 2d. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2d. Parent pixel comparison of the official TX table region vs the 15:41:19 official was identical (0 changed pixels in the TX data area)."
+      "note": "Elonmas Buy $24.04, price $0.000193, 2d, published 16:27:56 official Open Transactions un-scrolled row 3 on /tmp/fomo-gorkbot-desktop-1623-helper-official.png. Same row as published 1602 official; age stayed 2d. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2d. Parent pixel comparison of the official TX table region vs the 16:08:20 official was identical (0 changed pixels in the TX data area)."
     },
     {
       "ts": null,
@@ -87,7 +87,7 @@
       "pnl_pct": null,
       "by": "feed",
       "price": 0.00066,
-      "note": "JIMMY Buy $24.04, price $0.000660, 2d, published 16:08:20 official Open Transactions un-scrolled row 4 on /tmp/fomo-gorkbot-desktop-1602-helper-official.png. Same row as published 1533 official; age stayed 2d. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2d. Parent pixel comparison of the official TX table region vs the 15:41:19 official was identical (0 changed pixels in the TX data area)."
+      "note": "JIMMY Buy $24.04, price $0.000660, 2d, published 16:27:56 official Open Transactions un-scrolled row 4 on /tmp/fomo-gorkbot-desktop-1623-helper-official.png. Same row as published 1602 official; age stayed 2d. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2d. Parent pixel comparison of the official TX table region vs the 16:08:20 official was identical (0 changed pixels in the TX data area)."
     },
     {
       "ts": null,
@@ -99,7 +99,7 @@
       "pnl_pct": null,
       "by": "feed",
       "price": null,
-      "note": "5g7yNH...d7aBWs Received +$49.07, 2d, published 16:08:20 official Open Transactions un-scrolled row 5 on /tmp/fomo-gorkbot-desktop-1602-helper-official.png. Same row as published 1533 official; age stayed 2d. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2d. Parent pixel comparison of the official TX table region vs the 15:41:19 official was identical (0 changed pixels in the TX data area)."
+      "note": "5g7yNH...d7aBWs Received +$49.07, 2d, published 16:27:56 official Open Transactions un-scrolled row 5 on /tmp/fomo-gorkbot-desktop-1623-helper-official.png. Same row as published 1602 official; age stayed 2d. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2d. Parent pixel comparison of the official TX table region vs the 16:08:20 official was identical (0 changed pixels in the TX data area)."
     },
     {
       "ts": null,
@@ -111,7 +111,7 @@
       "pnl_pct": null,
       "by": "feed",
       "price": 0.000749,
-      "note": "JIMMY Buy $232.49, price $0.000749, 2d, published 16:08:20 official Open Transactions un-scrolled row 6 on /tmp/fomo-gorkbot-desktop-1602-helper-official.png. Same row as published 1533 official; age stayed 2d. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2d. Parent pixel comparison of the official TX table region vs the 15:41:19 official was identical (0 changed pixels in the TX data area)."
+      "note": "JIMMY Buy $232.49, price $0.000749, 2d, published 16:27:56 official Open Transactions un-scrolled row 6 on /tmp/fomo-gorkbot-desktop-1623-helper-official.png. Same row as published 1602 official; age stayed 2d. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2d. Parent pixel comparison of the official TX table region vs the 16:08:20 official was identical (0 changed pixels in the TX data area)."
     },
     {
       "ts": null,
@@ -123,7 +123,7 @@
       "pnl_pct": null,
       "by": "feed",
       "price": 0.00442,
-      "note": "PENGU Sell $234.59, price $0.00442, 2d, published 16:08:20 official Open Transactions un-scrolled row 7 on /tmp/fomo-gorkbot-desktop-1602-helper-official.png. Same row as published 1533 official; age stayed 2d. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2d. Parent pixel comparison of the official TX table region vs the 15:41:19 official was identical (0 changed pixels in the TX data area)."
+      "note": "PENGU Sell $234.59, price $0.00442, 2d, published 16:27:56 official Open Transactions un-scrolled row 7 on /tmp/fomo-gorkbot-desktop-1623-helper-official.png. Same row as published 1602 official; age stayed 2d. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2d. Parent pixel comparison of the official TX table region vs the 16:08:20 official was identical (0 changed pixels in the TX data area)."
     },
     {
       "ts": null,
@@ -135,7 +135,7 @@
       "pnl_pct": null,
       "by": "feed",
       "price": 0.00442,
-      "note": "PENGU Buy $234.75, price $0.00442, 2d, published 16:08:20 official Open Transactions un-scrolled row 8 on /tmp/fomo-gorkbot-desktop-1602-helper-official.png. Same row as published 1533 official; age stayed 2d. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2d. Parent pixel comparison of the official TX table region vs the 15:41:19 official was identical (0 changed pixels in the TX data area)."
+      "note": "PENGU Buy $234.75, price $0.00442, 2d, published 16:27:56 official Open Transactions un-scrolled row 8 on /tmp/fomo-gorkbot-desktop-1623-helper-official.png. Same row as published 1602 official; age stayed 2d. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2d. Parent pixel comparison of the official TX table region vs the 16:08:20 official was identical (0 changed pixels in the TX data area)."
     },
     {
       "ts": null,
@@ -147,7 +147,7 @@
       "pnl_pct": null,
       "by": "feed",
       "price": null,
-      "note": "6XqdWr...t1bXVg Sent -$14.22, 2w, published 16:08:20 official Open Transactions un-scrolled row 9 on /tmp/fomo-gorkbot-desktop-1602-helper-official.png. Same row as published 1533 official; age stayed 2w. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2w. Parent pixel comparison of the official TX table region vs the 15:41:19 official was identical (0 changed pixels in the TX data area)."
+      "note": "6XqdWr...t1bXVg Sent -$14.22, 2w, published 16:27:56 official Open Transactions un-scrolled row 9 on /tmp/fomo-gorkbot-desktop-1623-helper-official.png. Same row as published 1602 official; age stayed 2w. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2w. Parent pixel comparison of the official TX table region vs the 16:08:20 official was identical (0 changed pixels in the TX data area)."
     },
     {
       "ts": null,
@@ -159,7 +159,7 @@
       "pnl_pct": null,
       "by": "feed",
       "price": 341.65,
-      "note": "AVGOX Sell $14.51, price $341.65, 2w, published 16:08:20 official Open Transactions un-scrolled row 10 on /tmp/fomo-gorkbot-desktop-1602-helper-official.png. Same row as published 1533 official; age stayed 2w. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2w. Parent pixel comparison of the official TX table region vs the 15:41:19 official was identical (0 changed pixels in the TX data area)."
+      "note": "AVGOX Sell $14.51, price $341.65, 2w, published 16:27:56 official Open Transactions un-scrolled row 10 on /tmp/fomo-gorkbot-desktop-1623-helper-official.png. Same row as published 1602 official; age stayed 2w. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2w. Parent pixel comparison of the official TX table region vs the 16:08:20 official was identical (0 changed pixels in the TX data area)."
     },
     {
       "ts": null,
@@ -171,7 +171,7 @@
       "pnl_pct": null,
       "by": "feed",
       "price": 341.86,
-      "note": "AVGOX Buy $14.18, price $341.86, 2w, published 16:08:20 official Open Transactions un-scrolled row 11 on /tmp/fomo-gorkbot-desktop-1602-helper-official.png. Same row as published 1533 official; age stayed 2w. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2w. Parent pixel comparison of the official TX table region vs the 15:41:19 official was identical (0 changed pixels in the TX data area)."
+      "note": "AVGOX Buy $14.18, price $341.86, 2w, published 16:27:56 official Open Transactions un-scrolled row 11 on /tmp/fomo-gorkbot-desktop-1623-helper-official.png. Same row as published 1602 official; age stayed 2w. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2w. Parent pixel comparison of the official TX table region vs the 16:08:20 official was identical (0 changed pixels in the TX data area)."
     },
     {
       "ts": null,
@@ -183,7 +183,7 @@
       "pnl_pct": null,
       "by": "feed",
       "price": 75.92,
-      "note": "SOL Sell $14.57, price $75.92, 2w, published 16:08:20 official Open Transactions un-scrolled row 12 on /tmp/fomo-gorkbot-desktop-1602-helper-official.png. Same row as published 1533 official; age stayed 2w. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2w. Parent pixel comparison of the official TX table region vs the 15:41:19 official was identical (0 changed pixels in the TX data area)."
+      "note": "SOL Sell $14.57, price $75.92, 2w, published 16:27:56 official Open Transactions un-scrolled row 12 on /tmp/fomo-gorkbot-desktop-1623-helper-official.png. Same row as published 1602 official; age stayed 2w. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2w. Parent pixel comparison of the official TX table region vs the 16:08:20 official was identical (0 changed pixels in the TX data area)."
     },
     {
       "ts": null,
@@ -195,7 +195,7 @@
       "pnl_pct": null,
       "by": "feed",
       "price": 75.86,
-      "note": "SOL Buy $14.11, price $75.86, 2w, published 16:08:20 official Open Transactions un-scrolled row 13 on /tmp/fomo-gorkbot-desktop-1602-helper-official.png. Same row as published 1533 official; age stayed 2w. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2w. Parent pixel comparison of the official TX table region vs the 15:41:19 official was identical (0 changed pixels in the TX data area)."
+      "note": "SOL Buy $14.11, price $75.86, 2w, published 16:27:56 official Open Transactions un-scrolled row 13 on /tmp/fomo-gorkbot-desktop-1623-helper-official.png. Same row as published 1602 official; age stayed 2w. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2w. Parent pixel comparison of the official TX table region vs the 16:08:20 official was identical (0 changed pixels in the TX data area)."
     },
     {
       "ts": null,
@@ -207,7 +207,7 @@
       "pnl_pct": null,
       "by": "feed",
       "price": 0.000157,
-      "note": "AURA Sell $14.41, price $0.000157, 2w, published 16:08:20 official Open Transactions un-scrolled row 14 on /tmp/fomo-gorkbot-desktop-1602-helper-official.png. Same row as published 1533 official; age stayed 2w. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2w. Parent pixel comparison of the official TX table region vs the 15:41:19 official was identical (0 changed pixels in the TX data area)."
+      "note": "AURA Sell $14.41, price $0.000157, 2w, published 16:27:56 official Open Transactions un-scrolled row 14 on /tmp/fomo-gorkbot-desktop-1623-helper-official.png. Same row as published 1602 official; age stayed 2w. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2w. Parent pixel comparison of the official TX table region vs the 16:08:20 official was identical (0 changed pixels in the TX data area)."
     },
     {
       "ts": null,
@@ -219,7 +219,7 @@
       "pnl_pct": null,
       "by": "feed",
       "price": 0.000173,
-      "note": "AURA Buy $16.11, price $0.000173, 2w, published 16:08:20 official Open Transactions un-scrolled row 15 on /tmp/fomo-gorkbot-desktop-1602-helper-official.png. Same row as published 1533 official; age stayed 2w. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2w. Parent pixel comparison of the official TX table region vs the 15:41:19 official was identical (0 changed pixels in the TX data area)."
+      "note": "AURA Buy $16.11, price $0.000173, 2w, published 16:27:56 official Open Transactions un-scrolled row 15 on /tmp/fomo-gorkbot-desktop-1623-helper-official.png. Same row as published 1602 official; age stayed 2w. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2w. Parent pixel comparison of the official TX table region vs the 16:08:20 official was identical (0 changed pixels in the TX data area)."
     },
     {
       "ts": null,
@@ -231,7 +231,7 @@
       "pnl_pct": null,
       "by": "feed",
       "price": 2.5e-05,
-      "note": "RARECOIN Sell $16.76, price $0.0000250, 2w, published 16:08:20 official Open Transactions un-scrolled row 16 on /tmp/fomo-gorkbot-desktop-1602-helper-official.png. Same row as published 1533 official; age stayed 2w. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2w. Parent pixel comparison of the official TX table region vs the 15:41:19 official was identical (0 changed pixels in the TX data area). Parent inspection of the official PNG and a last-row crop shows the RARECOIN name fully visible and Sell $16.76 at $0.0000250 \u00b7 2w fully readable above the ticker."
+      "note": "RARECOIN Sell $16.76, price $0.0000250, 2w, published 16:27:56 official Open Transactions un-scrolled row 16 on /tmp/fomo-gorkbot-desktop-1623-helper-official.png. Same row as published 1602 official; age stayed 2w. Parent visual inspection of the official PNG and the Transactions table / Time column confirms this row reads 2w. Parent pixel comparison of the official TX table region vs the 16:08:20 official was identical (0 changed pixels in the TX data area). Parent inspection of the official PNG and a last-row crop shows the RARECOIN name fully visible and Sell $16.76 at $0.0000250 \u00b7 2w fully readable above the ticker."
     },
     {
       "ts": null,
@@ -3847,5 +3847,5 @@
     }
   ],
   "risk": null,
-  "notes": "Read-only helper capture of public https://fomo.family/profile/gorkbot?r=gorkbot (no sign-in wall). Chrome was already running from the previous 1533 pass with user-data-dir /home/box/chrome-profile/Fork-2. The helper reused that window, zoom 100%, maximized, on the clean profile URL; the page was already live so the address bar was not used. A parent precheck /tmp/fomo-gorkbot-desktop-1602-precheck.png at 16:04:19 ET (228140 bytes, md5 edd0717221c779e7acd5539465d30017) already showed leftover Closed selected (Your positions 143, page-1 first SOL $0.57 invested \u00b7 1d, first PENGU $93.60 invested \u00b7 2d, second PENGU $93.60 invested \u00b7 2d, Snowball $330.05 invested \u00b7 2d, PAIR $662.23 invested \u00b7 2d, PAIR PnL fully visible, no leftover popover), an expanded profile identity block, center $0.00 with no 24h badge, header cash chip $0.00 / Deposit more, header portfolio chip $0.00 / '--', Transactions selected, pointer on the empty taskbar, and no Reload toast, and was not used as the official Open frame. Closed was selected on the leftover precheck, so the helper clicked Open before official capture. Reload was not clicked. Parent pixel comparison of the precheck vs the 1533 leftover found 287 changed pixels: 197 on the taskbar clock (3:42 PM \u2192 4:04 PM), 2 header antialiasing pixels at x=1762, y=143-144, and 88 non-taskbar pixels at x=237-250, y=963-970, which is exactly the first PENGU Closed age glyph advancing from 1d to 2d (confirmed on 20x glyph crops: precheck 2d, leftover 1d). Chart, center value, header chips, identity, TX table, SOL (still 1d), the second PENGU (still 2d), Snowball (still 2d), and PAIR (still 2d) were identical (0 changed pixels in those regions). The official PNG is VALID: un-hovered Open + Transactions, Show dust checked, Your positions 2, pointer on the empty taskbar, mtime 16:08:20 ET, 207626 bytes, md5 9d16b0d229bf799ee1c2103a8ed0097c. No official retake was needed. open-positions.png and transactions.png are the same valid official bytes. Parent visual inspection of the official overview, header-chips 4x crop, identity/value 2x crop, Open-rows 2x crop, Open/Closed pills 6x crop, TX crop, and taskbar 3x crop confirmed: center $0.00 with no 24h badge; header cash chip $0.00 / Deposit more; header portfolio chip $0.00 / '--'; Open selected; no popover, no row hover, pointer on the empty taskbar (taskbar clock Sat Nov 28 4:08 PM). change_24h is published as null because no numeric 24h value was visible on the official frame; the helper also reported no 24h badge, which parent confirmed on the official identity/value crop ($0.00, empty space, then 24H/7D/30D/ALL toggles). Do not invent 0.00: Fomo has previously rendered a true zero as +$0. Official 24H chart was green: starts mid-left, a slight decline then a dip, a tall sharp peak, a decline with a shoulder, mid peaks, a later rounded peak, then a decline toward the lower right, then a slight uptick at the far right edge (right edge slightly above the local low just before the end; unchanged vs the 1533 official \u2014 parent pixel comparison of the chart region was identical, 0 changed pixels). Mid-page Total cash $0 is taken from the official frame. Tokens cash $0 and Perps cash $0 were verified on /tmp/fomo-gorkbot-desktop-1602-helper-open-total-cash-retake.png (mtime 16:08:51 ET, 212678 bytes, md5 f50c69f277d6ee7e88bc9e8c088d637b; Open selected, hover on mid-page Total cash $0 value text, Tokens cash balance $0, Perps cash balance $0, Transfer button not clicked). The FIRST helper-open-total-cash.png (mtime 16:08:28 ET, 211269 bytes, md5 fe3b081256028c257dac9f620cb8f9d4) is INVALID: it shows the Deposit/Withdraw cash-chip menu from capture lag, not the Tokens/Perps popover, and was left in place and not used as the cash proof. Valid Deposit/Withdraw menu proof is helper-open-cash-chip-menu.png (mtime 16:08:34 ET, 211311 bytes, md5 24834144da099d2549315988659dbf59); neither Deposit nor Withdraw was clicked. Parent pixel comparison of the official Open frame vs the 1533 official found 1285 changed pixels: 392 on the taskbar clock and 893 non-taskbar pixels at x=821-932, y=777-804, which is an antialiasing flicker of the selected Open pill's inner blue dot (same region as the 1517-to-1533 flicker), not a data change. Open rows, percents, MC, avg entry, cash chip, center value, identity, and the TX table data area were identical (0 changed pixels). PNG-verified Closed page-1 (valid proof is helper-closed-page1-top.png; pointer parked on the empty taskbar, Closed selected, first row SOL $0.57 visible). Parent visual inspection of a 2x crop of helper-closed-page1-top.png (mtime 16:09:15 ET, 228038 bytes, md5 ad121f109aba80a8875107049bbf4379) plus the Closed overview and precheck 20x age-glyph crops confirms: SOL $0.57 invested \u00b7 1d, avg entry $71.34 / exit $71.19, PnL -$0 / -0.20%; first PENGU $93.60 invested \u00b7 2d, $0.00443 / $0.00443, -$0.05 / -0.05%; second PENGU $93.60 invested \u00b7 2d, $0.00443 / $0.00443, -$0.05 / -0.05%; Snowball $330.05 invested \u00b7 2d, $0.000279 / $0.000225, -$66.97 / -20.29%; PAIR $662.23 invested \u00b7 2d, entry $0.000297 / exit $0.000150, PnL -$329.21 / -49.71% fully visible. The first PENGU's age glyph on 20x crops of the precheck (and unchanged on this Closed page-1 vs the precheck) is 2d and is visually distinct from the 1d glyph on SOL. The second PENGU's age glyph is still 2d. Snowball's age glyph is still 2d. PAIR's age glyph is still 2d. Parent pixel comparison of the closed-page1-top vs the 1533 leftover/closed-page1-top-retake found 90 non-taskbar changed pixels: 88 at the first PENGU age glyph (x=237-250, y=963-970) and 2 antialiasing pixels at y=143-144 that are not a header-chip value change; vs this pass's precheck, Closed page content was identical (0 changed pixels outside the taskbar clock). first SOL $0.57 stayed 1d; first PENGU $93.60 age advanced from 1d to 2d; second PENGU $93.60 stayed 2d; Snowball $330.05 age stayed 2d; PAIR $662.23 invested amount is unchanged and its age glyph on this frame is still 2d. This is an age advance only, not a Closed list change (same tokens and invested amounts; no new first row; header still 143). leftover.png is the same valid Closed page-1 bytes as closed-page1-top (mtime 16:09:19 ET, 228038 bytes, md5 ad121f109aba80a8875107049bbf4379, leftover mtime 16:09:19 ET / closed-page1-top mtime 16:09:15 ET). pages 2-6 were not recaptured this pass and are kept from the 1645 valid retakes (do not use stale Nov 26 files that share the 1533 prefix, and do not use stale Nov 27 files that share the 1232 prefix). official Transactions top 16 same sides/tokens/usd/prices/ages as 1533 official (rows 1-8 still 2d, rows 9-16 still 2w; parent inspection of the official TX table confirmed those ages; parent pixel comparison of the official TX table region was identical in the TX data area); RARECOIN name fully visible."
+  "notes": "Read-only helper capture of public https://fomo.family/profile/gorkbot?r=gorkbot (no sign-in wall). Chrome was already running from the previous 1602 pass with user-data-dir /home/box/chrome-profile/Fork-2. The helper reused that window, zoom 100%, maximized, on the clean profile URL; the page was already live so the address bar was not used. A parent precheck /tmp/fomo-gorkbot-desktop-1623-precheck.png at 16:24:25 ET (227762 bytes, md5 ce3fd55bd6827a43e2d891d369af26f4) already showed leftover Closed selected (Your positions 143, page-1 first SOL $0.57 invested \u00b7 1d, first PENGU $93.60 invested \u00b7 2d, second PENGU $93.60 invested \u00b7 2d, Snowball $330.05 invested \u00b7 2d, PAIR $662.23 invested \u00b7 2d, PAIR PnL fully visible, no leftover popover), an expanded profile identity block, center $0.00 with no 24h badge, header cash chip $0.00 / Deposit more, header portfolio chip $0.00 / '--', Transactions selected, pointer on the empty taskbar, and no Reload toast, and was not used as the official Open frame. Closed was selected on the leftover precheck, so the helper clicked Open before official capture. Reload was not clicked. Parent pixel comparison of the precheck vs the 1602 leftover found 128 changed pixels, all on the taskbar clock (4:09 PM \u2192 4:24 PM); PAGE_CHANGED was 0. Chart, center value, header chips, identity, Open/Closed pills, TX table, and all visible Closed rows including ages were identical (0 changed page pixels). The official PNG is VALID: un-hovered Open + Transactions, Show dust checked, Your positions 2, pointer on the empty taskbar, mtime 16:27:56 ET, 207744 bytes, md5 ccbb166ee24261a1a4e42364a545abcc. No official retake was needed. open-positions.png and transactions.png are the same valid official bytes. Parent visual inspection of the official overview, header-chips 4x crop, identity/value 2x crop, Open-rows 2x crop, Open/Closed pills 6x crop, TX crop, and taskbar 3x crop confirmed: center $0.00 with no 24h badge; header cash chip $0.00 / Deposit more; header portfolio chip $0.00 / '--'; Open selected; no popover, no row hover, pointer on the empty taskbar (taskbar clock Sat Nov 28 4:27 PM). change_24h is published as null because no numeric 24h value was visible on the official frame; the helper also reported no 24h badge, which parent confirmed on the official identity/value crop ($0.00, empty space, then 24H/7D/30D/ALL toggles). Do not invent 0.00: Fomo has previously rendered a true zero as +$0. Official 24H chart was green: starts mid-left, a slight decline then a dip, a tall sharp peak, a decline with a shoulder, mid peaks, a later rounded peak, then a decline toward the lower right, then a slight uptick at the far right edge (right edge slightly above the local low just before the end; unchanged vs the 1602 official \u2014 parent pixel comparison of the chart region was identical, 0 changed pixels). Tokens cash $0 and Perps cash $0 were verified on helper-open-total-cash.png at 16:28:07 ET (212326 bytes, md5 bd4a04467dd8ad943912b04220cd9669); the first open-total-cash.png is VALID (Tokens/Perps popover and Transfer visible, Transfer not clicked) and was used as the cash proof. Valid Deposit/Withdraw menu proof is helper-open-cash-chip-menu-retake2.png at 16:28:46 ET (211304 bytes, md5 a2477baaa4f18ded03270f4956991874); neither clicked. The first helper-open-cash-chip-menu.png at 16:28:17 ET and helper-open-cash-chip-menu-retake.png at 16:28:23 ET are INVALID (menu not visible, capture lag) and were left in place and not used. The valid cash hover was captured while Open was still selected and was not used for official Open marks. Closed page-1 first row re-verified SOL $0.57, age still 1d, header still 143, first PENGU $93.60 still 2d, second PENGU $93.60 still 2d, Snowball age still 2d, PAIR invested $662.23 age still 2d, PAIR PnL fully visible. No Closed list change and no age advance vs the 1602 leftover: parent pixel comparison of helper-closed-page1-top.png vs the 1602 leftover found 0 changed page pixels (61 taskbar-clock pixels only). Parent pixel comparison of closed-page1-top vs this run's 16:24:25 precheck also found 0 changed page pixels (67 taskbar-clock pixels only). PAIR $662.23 invested amount is unchanged; the age glyph on this frame is still 2d. Valid Closed proof is helper-closed-page1-top.png at 16:29:02 ET (227892 bytes, md5 0ae2b1b1d7145282217810de8a2d6066), pointer on the empty taskbar. helper-leftover.png is the same valid Closed page-1 bytes as closed-page1-top (leftover mtime 16:29:03 ET). Pages 2-6 were not recaptured this pass and are kept from the 1645 valid retakes (do not use stale Nov 26 files that share the 1533 prefix, and do not use stale Nov 27 files that share the 1232 prefix). official Transactions top 16 same sides/tokens/usd/prices/ages as 1602 official (rows 1-8 still 2d, rows 9-16 still 2w; parent inspection of the official TX table confirmed those ages; parent pixel comparison of the official TX table region was identical in the TX data area); RARECOIN name fully visible. The only non-clock official difference vs the 1602 official was a 132-pixel antialiasing flicker of the selected Open pill's inner blue dot (x=862-875, y=784-797), not a data change."
 }
